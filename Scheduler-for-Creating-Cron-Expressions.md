@@ -1,3 +1,15 @@
+## Table of Contents
+| S.No      | Description |
+| ----------- | ----------- |
+| 1.      | [Goals](https://github.com/SakshamHaryana-SE/dst/wiki/HLD----AMJ#Goal) |
+| 2.   | [Use Cases](https://github.com/SakshamHaryana-SE/dst/wiki/HLD----AMJ#Use-Cases) |
+| 3.   | [Block Diagram](https://github.com/SakshamHaryana-SE/dst/wiki/HLD----AMJ#Block-Diagram) |
+| 4.   | [Wireframes](https://github.com/SakshamHaryana-SE/dst/wiki/HLD----AMJ#Wireframes) |
+| 5.   | [Schemas](https://github.com/SakshamHaryana-SE/dst/wiki/HLD----AMJ#Schemas) |
+| 6.   | [Non-Functional Estimates](https://github.com/SakshamHaryana-SE/dst/wiki/HLD----AMJ#Non-Functional-Estimates) |
+
+***
+
 ## Sample UIs 
 Taken from - firebase compose notification.
 * Recurring
@@ -30,12 +42,3 @@ The UI will output a [cron expression](https://docs.oracle.com/cd/E12058_01/doc/
 The sample schema for the table is shown below.
 
 ![DB Schema (1)](https://user-images.githubusercontent.com/7413816/162722548-25117fdf-ffe5-42bf-bde9-6863ddab17d6.jpg)
-
-
-
-
-
-
-
-
-
