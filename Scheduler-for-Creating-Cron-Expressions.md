@@ -2,9 +2,9 @@
 | S.No | Description |
 | ---- | ----------- |
 | 1.   | [Wireframes](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expressions#wireframes) |
-| 2.   | [Block Diagram](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expression#Block-Diagram) |
-| 3.   | [Schemas](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expression#Schemas) |
-| 4.   | [Non-Functional Estimates](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expression#Non-Functional-Estimates) |
+| 2.   | [Block Diagram](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expressions#block-diagram) |
+| 3.   | [Schemas](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expression#dchemas) |
+| 4.   | [Non-Functional Estimates](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expression#non-functional-estimates) |
 
 ***
 
