@@ -3,7 +3,7 @@
 | ---- | ----------- |
 | 1.   | [Wireframes](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expressions#wireframes) |
 | 2.   | [Block Diagram](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expressions#block-diagram) |
-| 3.   | [Schemas](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expression#dchemas) |
+| 3.   | [Schemas](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expression#schemas) |
 | 4.   | [Non-Functional Estimates](https://github.com/samagra-comms/community/wiki/Scheduler-for-Creating-Cron-Expression#non-functional-estimates) |
 
 ***
